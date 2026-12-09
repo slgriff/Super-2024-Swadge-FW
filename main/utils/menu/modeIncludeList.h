@@ -37,6 +37,7 @@
 #include "colorchord.h"
 #include "dance.h"
 #include "factoryTest.h"
+#include "fairigotchi.h"
 #include "fairyCollection.h"
 #include "gamepad.h"
 #include "gossipStone.h"
